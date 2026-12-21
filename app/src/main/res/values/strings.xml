@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeliveryApp</string>
+
+    <string name="login_title">Добро пожаловать!</string>
+    <string name="login_subtitle">Вкусная еда уже рядом</string>
+    <string name="login_hint">Введите логин</string>
+    <string name="password_hint">Введите пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="empty_fields">Заполните все поля</string>
+    <string name="short_password">Пароль должен содержать минимум 5 символов</string>
+    <string name="login_success">Добро пожаловать!</string>
+
+    <string name="order_title">Мой заказ</string>
+    <string name="order_empty">Корзина пока пуста</string>
+    <string name="order_total">Итого: %1$d руб.</string>
+    <string name="checkout">Оформить заказ</string>
+    <string name="back">Назад</string>
+    <string name="order_items_description">Список выбранных блюд и их количества</string>
+    <string name="order_success">Заказ оформлен: %1$d руб.</string>
+    <string name="order_error">Не удалось оформить заказ</string>
+    <string name="add_food_message">%1$s добавлено в заказ</string>
+    <string name="empty_basket_message">Добавьте блюда в заказ</string>
+</resources>
